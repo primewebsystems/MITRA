@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | MITRA CLOTHES AND SAREE CENTRE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .gallery-item {
+            width: 100%;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            display: block;
+            filter: grayscale(10%);
+            transition: var(--transition);
+        }
+
+        .gallery-item img:hover {
+            filter: grayscale(0%);
+            transform: scale(1.02);
+        }
+
+        .gallery-label {
+            background: var(--secondary-black);
+            padding: 15px;
+            text-align: center;
+            color: var(--rich-gold);
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">MITRA CLOTHES</a>
+            <button class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="nav-drawer">
+        <span class="close-btn">&times;</span>
+        <a href="index.html">Home</a>
+        <a href="products.html">What We Sell</a>
+        <a href="brands.html">Brands</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Visit Us</a>
+    </nav>
+
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h1 class="gold-text">Store Gallery</h1>
+                <div class="divider"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Saree Section -->
+                <div class="gallery-item">
+                    <img src="cotton.webp" alt="Premium Saree">
+                    <div class="gallery-label">Pure Cotton Saree</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="kan.jpg" alt="Designer Saree">
+                    <div class="gallery-label">Modern Designer Silk</div>
+                </div>
+
+                <!-- Shirts Section -->
+                <div class="gallery-item">
+                    <img src="len.webp" alt="Linen Shirt">
+                    <div class="gallery-label">Pure Linen Shirts - Premium Feel</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=1200&auto=format&fit=crop"
+                        alt="Formal Shirt">
+                    <div class="gallery-label">Executive Formal Wear Collection</div>
+                </div>
+
+                <!-- Pants & Store Section -->
+                <div class="gallery-item">
+                    <img src="fmt.jpg" alt="Premium Pants">
+                    <div class="gallery-label">Formal Trousers & Office Wear</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MITRA CLOTHES AND SAREE CENTRE. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

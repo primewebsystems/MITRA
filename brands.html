@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brands | MITRA CLOTHES AND SAREE CENTRE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .brand-section {
+            margin-bottom: 50px;
+        }
+
+        .brand-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .brand-card {
+            background: var(--secondary-black);
+            padding: 20px;
+            text-align: center;
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 80px;
+        }
+
+        .brand-card span {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: var(--rich-gold);
+        }
+
+        .disclaimer {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: var(--text-gray);
+            text-align: center;
+            font-style: italic;
+        }
+
+        @media (min-width: 768px) {
+            .brand-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">MITRA CLOTHES</a>
+            <button class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="nav-drawer">
+        <span class="close-btn">&times;</span>
+        <a href="index.html">Home</a>
+        <a href="products.html">What We Sell</a>
+        <a href="brands.html">Brands</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Visit Us</a>
+    </nav>
+
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h1 class="gold-text">Our Brands</h1>
+                <div class="divider"></div>
+            </div>
+
+            <!-- Shirt Brands -->
+            <div class="brand-section">
+                <h2 class="gold-text" style="text-align: center; margin-bottom: 25px;">Available for Shirts</h2>
+                <div class="brand-grid">
+                    <div class="brand-card"><i class="fas fa-layer-group"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i><span>Lenin</span>
+                    </div>
+                    <div class="brand-card"><i class="fas fa-tshirt"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i><span>Aravind</span>
+                    </div>
+                    <div class="brand-card"><i class="fas fa-medal"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i><span>Aditya
+                            Birla</span></div>
+                    <div class="brand-card"><i class="fas fa-certificate"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i><span>Linen
+                            Club</span></div>
+                </div>
+            </div>
+
+            <!-- Pant Brands -->
+            <div class="brand-section">
+                <h2 class="gold-text" style="text-align: center; margin-bottom: 25px;">Available for Pants</h2>
+                <div class="brand-grid">
+                    <div class="brand-card"><i class="fas fa-user-tie"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i><span>Raymond</span>
+                    </div>
+                    <div class="brand-card"><i class="fas fa-star"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i><span>Siyaram's</span>
+                    </div>
+                    <div class="brand-card"><i class="fas fa-check-double"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i><span>Donear</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Saree Brands -->
+            <div class="brand-section">
+                <h2 class="gold-text" style="text-align: center; margin-bottom: 25px;">Available for Sarees</h2>
+                <div class="brand-grid">
+                    <div class="brand-card">
+                        <i class="fas fa-crown"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i>
+                        <span>Kanchipuram</span>
+                    </div>
+                    <div class="brand-card">
+                        <i class="fas fa-gem" style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i>
+                        <span>Dharmavaram</span>
+                    </div>
+                    <div class="brand-card">
+                        <i class="fas fa-award"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i>
+                        <span>Pure Pattu</span>
+                    </div>
+                    <div class="brand-card">
+                        <i class="fas fa-star"
+                            style="color: var(--rich-gold); margin-bottom: 10px; display: block;"></i>
+                        <span>Gadwal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MITRA CLOTHES AND SAREE CENTRE. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

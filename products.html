@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What We Sell | MITRA CLOTHES AND SAREE CENTRE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .product-section {
+            margin-bottom: 50px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .item-list {
+            list-style: none;
+            padding-top: 15px;
+        }
+
+        .item-list li {
+            margin-bottom: 5px;
+            color: var(--text-gray);
+            display: flex;
+            align-items: center;
+        }
+
+        .item-list li i {
+            color: var(--rich-gold);
+            margin-right: 12px;
+            font-size: 0.85rem;
+        }
+
+        .highlight-card {
+            background: #111;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 8px;
+            /* Slightly softer corners */
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            overflow: hidden;
+            /* Ensure image doesn't overflow corners */
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(212, 175, 55, 0.4);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+        }
+
+        .highlight-card img {
+            width: 100%;
+            height: 300px;
+            /* Fixed height for consistency */
+            object-fit: cover;
+            /* Edge-to-edge fit as requested */
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .highlight-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .card-content {
+            padding: 25px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0) 100%);
+        }
+
+        .card-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">MITRA CLOTHES</a>
+            <button class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="nav-drawer">
+        <span class="close-btn">&times;</span>
+        <a href="index.html">Home</a>
+        <a href="products.html">What We Sell</a>
+        <a href="brands.html">Brands</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Visit Us</a>
+    </nav>
+
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h1 class="gold-text">Our Collection</h1>
+                <div class="divider"></div>
+            </div>
+
+            <!-- Sarees Section -->
+            <div class="product-section">
+                <h2 class="gold-text">Sarees</h2>
+                <div class="product-grid">
+                    <div class="highlight-card">
+                        <img src="kan.jpg" alt="Pattu Sarees">
+                        <div class="card-content">
+                            <h3 class="gold-text">Premium Pattu</h3>
+                            <ul class="item-list">
+                                <li><i class="fas fa-check"></i> Pure Dharamavaram Pattu</li>
+                                <li><i class="fas fa-check"></i> Kanchipuram Pattu Sarees</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <img src="silk.webp" alt="Silk & Work Sarees">
+                        <div class="card-content">
+                            <h3 class="gold-text">Silk & Work</h3>
+                            <ul class="item-list">
+                                <li><i class="fas fa-check"></i> Soft Silk Pattu</li>
+                                <li><i class="fas fa-check"></i> Elegant Work Sarees</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shirts Section -->
+            <div class="product-section">
+                <h2 class="gold-text">Shirts</h2>
+                <div class="product-grid">
+                    <div class="highlight-card">
+                        <img src="len.webp" alt="Formal Shirts">
+                        <div class="card-content">
+                            <h3 class="gold-text">Executive Formals</h3>
+                            <ul class="item-list">
+                                <li><i class="fas fa-check"></i> Pure Linen Collection</li>
+                                <li><i class="fas fa-check"></i> Premium White Formals</li>
+                                <li><i class="fas fa-check"></i> Sharp Executive Fits</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <img src="cas.webp" alt="Casual Shirts">
+                        <div class="card-content">
+                            <h3 class="gold-text">Premium Casuals</h3>
+                            <ul class="item-list">
+                                <li><i class="fas fa-check"></i> Cotton Casual Shirts</li>
+                                <li><i class="fas fa-check"></i> Printed Party Wear</li>
+                                <li><i class="fas fa-check"></i> Comfort Fit Collection</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pants Section -->
+            <div class="product-section">
+                <h2 class="gold-text">Pants</h2>
+                <div class="product-grid">
+                    <div class="highlight-card">
+                        <img src="m2.jpg" alt="Formal Pants">
+                        <div class="card-content">
+                            <h3 class="gold-text">Formal Trousers</h3>
+                            <ul class="item-list">
+                                <li><i class="fas fa-check"></i> Raymond & Siyaram's Fabric</li>
+                                <li><i class="fas fa-check"></i> Sharp Office Fit</li>
+                                <li><i class="fas fa-check"></i> Durable Formal Wear</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <img src="ex.webp" alt="Executive Office Wear">
+                        <div class="card-content">
+                            <h3 class="gold-text">Executive Wear</h3>
+                            <ul class="item-list">
+                                <li><i class="fas fa-check"></i> Premium Cotton Trousers</li>
+                                <li><i class="fas fa-check"></i> Stretchable Comfort Fits</li>
+                                <li><i class="fas fa-check"></i> Multiple Brand Options</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Traditional Wear Section -->
+            <div class="product-section">
+                <h2 class="gold-text">Traditional Wear</h2>
+                <div class="product-grid">
+                    <div class="highlight-card">
+                        <img src="do.webp" alt="Dhotis">
+                        <div class="card-content">
+                            <h3 class="gold-text">Premium Dhotis</h3>
+                            <ul class="item-list">
+                                <li><i class="fas fa-check"></i> Pure Cotton Dhotis</li>
+                                <li><i class="fas fa-check"></i> Traditional Silk Border</li>
+                                <li><i class="fas fa-check"></i> Perfect for Rituals</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MITRA CLOTHES AND SAREE CENTRE. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
